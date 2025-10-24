@@ -1,0 +1,34 @@
+pruebas
+php artisan make:test CategoriaControllerTest
+php artisan make:test LoginTest
+php artisan test
+
+
+
+
+ejecutucion
+php artisan serve 
+
+creacionde ramas base 
+git checkout -b develop
+git push -u origin develop
+
+
+fechure branch
+ git checkout -b feature/login-form develop
+
+
+ 🧯 Hotfix branch
+git checkout -b hotfix/fix-login-error main
+
+
+🚀 Release branch
+git checkout -b release/v1.0 develop
+
+
+
+
+
+
+
+

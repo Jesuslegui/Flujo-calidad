@@ -66,6 +66,40 @@
     <p class="lead animate__animated animate__fadeInUp mb-5">
         Aprende cómo implementar <strong>control de calidad, automatización de pruebas y despliegue continuo</strong>
         en proyectos Laravel con un enfoque ágil y profesional.
+<br>
+
+       <div class="my-4 p-3 bg-white rounded shadow-sm animate__animated animate__fadeIn">
+            <h3 class="text-primary mb-3">👥 Integrantes del Equipo</h3>
+            <div class="row justify-content-center">
+                <div class="col-md-4">
+                    <div class="card border-0 mb-3">
+                        <div class="card-body">
+                            <i class="bi bi-person-circle text-primary fs-1"></i>
+                            <h5 class="card-title mt-2">Jesus Leguizamo</h5>
+                            <p class="card-text text-muted">Estudiante</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 mb-3">
+                        <div class="card-body">
+                            <i class="bi bi-person-circle text-success fs-1"></i>
+                            <h5 class="card-title mt-2">Jackeline Garcia</h5>
+                            <p class="card-text text-muted">estudiante</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 mb-3">
+                        <div class="card-body">
+                            <i class="bi bi-person-circle text-warning fs-1"></i>
+                            <h5 class="card-title mt-2">Stiven Cuero</h5>
+                            <p class="card-text text-muted">Estudiante</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </p>
 
     <div class="row justify-content-center g-4">
@@ -116,7 +150,7 @@
     </div>
 
     <footer class="mt-5">
-        <p>Desarrollado por <strong>Jesús David Leguízamo</strong> — Proyecto QA & CI/CD con Laravel 💻</p>
+        <p> <strong>JD</strong> — Proyecto QA & CI/CD con Laravel 💻</p>
     </footer>
 </div>
 
